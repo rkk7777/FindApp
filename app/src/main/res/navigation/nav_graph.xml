@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/carDetailsFragment"
+        android:name="com.example.autopay.ui.CarDetailsFragment"
+        android:label="@string/details"
+        tools:layout="@layout/fragment_car_details">
+        <argument
+            android:name="carId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.autopay.ui.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/garageFragment"
+        android:name="com.example.autopay.ui.GarageFragment"
+        android:label="@string/nav_garage"
+        tools:layout="@layout/fragment_garage" />
+
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="com.example.autopay.ui.ServicesFragment"
+        android:label="@string/nav_services"
+        tools:layout="@layout/fragment_services" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.autopay.ui.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment android:id="@+id/tripsFragment" android:name="com.example.autopay.ui.TripsFragment" android:label="@string/trips" />
+    <fragment android:id="@+id/adminFragment" android:name="com.example.autopay.ui.AdminFragment" android:label="@string/admin" />
+    <fragment android:id="@+id/parkingFragment" android:name="com.example.autopay.ui.ParkingFragment" android:label="@string/parking" />
+    <fragment android:id="@+id/insuranceFragment" android:name="com.example.autopay.ui.InsuranceFragment" android:label="@string/insurance" />
+</navigation>

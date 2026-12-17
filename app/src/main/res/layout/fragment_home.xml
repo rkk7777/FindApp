@@ -1,0 +1,10 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ScreenScroll">
+<LinearLayout style="@style/Page">
+<LinearLayout style="@style/HeaderRow">
+    <TextView android:id="@+id/title" style="@style/HeaderTitle" android:text="@string/app_name"/>
+    <ImageButton android:id="@+id/info" style="@style/HeaderIcon" android:src="@drawable/ic_info" android:contentDescription="@string/author"/>
+</LinearLayout>
+    <TextView android:id="@+id/demo" style="@style/Line" android:text="@string/demo"/>
+    <LinearLayout android:id="@+id/content" style="@style/ScreenContent"/>
+</LinearLayout>
+</ScrollView>

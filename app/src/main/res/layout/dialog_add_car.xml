@@ -1,0 +1,5 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ScreenScroll">
+<LinearLayout style="@style/Page">
+    <LinearLayout android:id="@+id/fields" style="@style/ScreenContent"/>
+</LinearLayout>
+</ScrollView>

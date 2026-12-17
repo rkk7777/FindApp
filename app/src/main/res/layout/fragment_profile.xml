@@ -1,0 +1,9 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ScreenScroll">
+<LinearLayout style="@style/Page">
+    <LinearLayout style="@style/HeaderRow">
+        <TextView android:id="@+id/title" style="@style/HeaderTitle" android:text="@string/nav_profile"/>
+        <ImageButton android:id="@+id/admin" style="@style/HeaderIcon" android:src="@drawable/ic_admin" android:contentDescription="@string/admin"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/content" style="@style/ScreenContent"/>
+</LinearLayout>
+</ScrollView>

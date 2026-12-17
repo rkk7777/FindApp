@@ -1,0 +1,8 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ScreenScroll">
+<LinearLayout style="@style/Page">
+    <TextView android:id="@+id/title" style="@style/Heading" android:text="@string/author"/>
+    <ImageView android:id="@+id/avatar" style="@style/Photo" android:src="@drawable/ic_profile" android:scaleType="fitCenter" android:padding="28dp" android:contentDescription="@string/student"/>
+    <TextView android:id="@+id/bio" style="@style/Card" android:text="@string/bio" android:lineSpacingExtra="6dp"/>
+    <Button android:id="@+id/back" style="@style/Action" android:text="@string/back"/>
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,1 @@
+<resources><style name="ScreenSearch" parent="BaseSearch"><item name="android:importantForAutofill">no</item></style></resources>
